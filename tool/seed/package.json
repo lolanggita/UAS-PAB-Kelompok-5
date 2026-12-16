@@ -1,0 +1,12 @@
+{
+  "name": "jejak-karbon-seed",
+  "private": true,
+  "type": "module",
+  "description": "Mengisi koleksi konten Firestore JejakKarbon",
+  "scripts": {
+    "seed": "node seed.mjs"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.0.0"
+  }
+}

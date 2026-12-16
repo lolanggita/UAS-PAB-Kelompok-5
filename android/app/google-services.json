@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1055255930330",
+    "project_id": "jejakkarbon-kel5",
+    "storage_bucket": "jejakkarbon-kel5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055255930330:android:bad89be8b7cfe9c55b0ce3",
+        "android_client_info": {
+          "package_name": "com.example.jejak_karbon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwxlwPU84unoPS8ttXxZUx8kUm0Jp8rAc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
