@@ -1,0 +1,154 @@
+{
+  "motor": {
+    "category": "transportasi",
+    "type": "motor",
+    "label": "Sepeda motor",
+    "value": 0.113,
+    "unit": "km",
+    "source": "DESNZ/DEFRA UK GHG Conversion Factors 2023 (per penumpang-km)"
+  },
+  "ojek_online": {
+    "category": "transportasi",
+    "type": "ojek_online",
+    "label": "Ojek online (motor)",
+    "value": 0.113,
+    "unit": "km",
+    "source": "DESNZ/DEFRA UK GHG Conversion Factors 2023 (per penumpang-km)"
+  },
+  "mobil_bensin": {
+    "category": "transportasi",
+    "type": "mobil_bensin",
+    "label": "Mobil pribadi (bensin)",
+    "value": 0.164,
+    "unit": "km",
+    "source": "DESNZ/DEFRA UK GHG Conversion Factors 2023 (per penumpang-km)"
+  },
+  "mobil_diesel": {
+    "category": "transportasi",
+    "type": "mobil_diesel",
+    "label": "Mobil pribadi (diesel)",
+    "value": 0.168,
+    "unit": "km",
+    "source": "DESNZ/DEFRA UK GHG Conversion Factors 2023 (per penumpang-km)"
+  },
+  "taksi": {
+    "category": "transportasi",
+    "type": "taksi",
+    "label": "Taksi / taksi online",
+    "value": 0.149,
+    "unit": "km",
+    "source": "DESNZ/DEFRA UK GHG Conversion Factors 2023 (per penumpang-km)"
+  },
+  "bus": {
+    "category": "transportasi",
+    "type": "bus",
+    "label": "Bus / TransJakarta / angkot",
+    "value": 0.102,
+    "unit": "km",
+    "source": "DESNZ/DEFRA UK GHG Conversion Factors 2023 (per penumpang-km)"
+  },
+  "kereta": {
+    "category": "transportasi",
+    "type": "kereta",
+    "label": "Kereta / KRL / MRT / LRT",
+    "value": 0.035,
+    "unit": "km",
+    "source": "DESNZ/DEFRA UK GHG Conversion Factors 2023 (per penumpang-km)"
+  },
+  "sepeda": {
+    "category": "transportasi",
+    "type": "sepeda",
+    "label": "Sepeda",
+    "value": 0.0,
+    "unit": "km",
+    "source": "Tanpa emisi langsung"
+  },
+  "jalan_kaki": {
+    "category": "transportasi",
+    "type": "jalan_kaki",
+    "label": "Jalan kaki",
+    "value": 0.0,
+    "unit": "km",
+    "source": "Tanpa emisi langsung"
+  },
+  "listrik_pln": {
+    "category": "listrik",
+    "type": "listrik_pln",
+    "label": "Listrik PLN (rumah tangga)",
+    "value": 0.87,
+    "unit": "kWh",
+    "source": "Ditjen Ketenagalistrikan KESDM - Faktor Emisi GRK Sistem Interkoneksi Jawa-Madura-Bali 2019 (wajib diverifikasi nilai terbaru)"
+  },
+  "daging_sapi": {
+    "category": "makanan",
+    "type": "daging_sapi",
+    "label": "Daging sapi (100 g)",
+    "value": 9.95,
+    "unit": "porsi",
+    "source": "Poore & Nemecek (2018), Science; via Our World in Data (per 100 g)"
+  },
+  "daging_kambing": {
+    "category": "makanan",
+    "type": "daging_kambing",
+    "label": "Daging kambing (100 g)",
+    "value": 3.97,
+    "unit": "porsi",
+    "source": "Poore & Nemecek (2018), Science; via Our World in Data (per 100 g)"
+  },
+  "daging_ayam": {
+    "category": "makanan",
+    "type": "daging_ayam",
+    "label": "Daging ayam (100 g)",
+    "value": 0.99,
+    "unit": "porsi",
+    "source": "Poore & Nemecek (2018), Science; via Our World in Data (per 100 g)"
+  },
+  "ikan": {
+    "category": "makanan",
+    "type": "ikan",
+    "label": "Ikan budidaya (100 g)",
+    "value": 1.36,
+    "unit": "porsi",
+    "source": "Poore & Nemecek (2018), Science; via Our World in Data (per 100 g)"
+  },
+  "telur": {
+    "category": "makanan",
+    "type": "telur",
+    "label": "Telur (2 butir, ±100 g)",
+    "value": 0.47,
+    "unit": "porsi",
+    "source": "Poore & Nemecek (2018), Science; via Our World in Data (per 100 g)"
+  },
+  "tahu_tempe": {
+    "category": "makanan",
+    "type": "tahu_tempe",
+    "label": "Tahu / tempe (100 g)",
+    "value": 0.32,
+    "unit": "porsi",
+    "source": "Poore & Nemecek (2018), Science; via Our World in Data (per 100 g)"
+  },
+  "nasi": {
+    "category": "makanan",
+    "type": "nasi",
+    "label": "Nasi (1 porsi, ±100 g beras)",
+    "value": 0.45,
+    "unit": "porsi",
+    "source": "Poore & Nemecek (2018), Science; via Our World in Data (per 100 g)"
+  },
+  "sayur_buah": {
+    "category": "makanan",
+    "type": "sayur_buah",
+    "label": "Sayur / buah (100 g)",
+    "value": 0.05,
+    "unit": "porsi",
+    "source": "Poore & Nemecek (2018), Science; via Our World in Data (per 100 g)"
+  },
+  "susu": {
+    "category": "makanan",
+    "type": "susu",
+    "label": "Susu sapi (1 gelas 250 ml)",
+    "value": 0.79,
+    "unit": "porsi",
+    "source": "Poore & Nemecek (2018), Science; via Our World in Data (per 100 g)"
+  }
+}
