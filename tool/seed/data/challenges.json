@@ -1,0 +1,30 @@
+{
+  "tiga_hari_rendah": {
+    "title": "Tiga Hari Rendah Emisi",
+    "description": "Catat aktivitas 3 hari berturut-turut dengan emisi harian minimal 10% di bawah target harianmu.",
+    "durationDays": 3,
+    "targetReductionPct": 10,
+    "points": 40
+  },
+  "lima_hari_sesuai_target": {
+    "title": "Lima Hari Sesuai Target",
+    "description": "Catat aktivitas 5 hari berturut-turut dan jaga emisi harian tidak melebihi target harianmu.",
+    "durationDays": 5,
+    "targetReductionPct": 0,
+    "points": 50
+  },
+  "seminggu_hemat": {
+    "title": "Seminggu Hemat Karbon",
+    "description": "Catat aktivitas 7 hari berturut-turut dengan emisi harian minimal 20% di bawah target harianmu.",
+    "durationDays": 7,
+    "targetReductionPct": 20,
+    "points": 100
+  },
+  "dua_minggu_hijau": {
+    "title": "Dua Minggu Gaya Hidup Hijau",
+    "description": "Catat aktivitas 14 hari berturut-turut dengan emisi harian minimal 30% di bawah target harianmu.",
+    "durationDays": 14,
+    "targetReductionPct": 30,
+    "points": 250
+  }
+}

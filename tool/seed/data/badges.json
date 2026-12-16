@@ -1,0 +1,38 @@
+{
+  "langkah_pertama": {
+    "name": "Langkah Pertama",
+    "criteria": "first_activity",
+    "icon": "🌱",
+    "description": "Mencatat aktivitas pertama."
+  },
+  "pencatat_rajin": {
+    "name": "Pencatat Rajin",
+    "criteria": "activities_10",
+    "icon": "📒",
+    "description": "Mencatat 10 aktivitas."
+  },
+  "hari_hemat": {
+    "name": "Hari Hemat",
+    "criteria": "under_target_day",
+    "icon": "💚",
+    "description": "Satu hari dengan emisi di bawah target."
+  },
+  "konsisten_7": {
+    "name": "Konsisten 7 Hari",
+    "criteria": "streak_7",
+    "icon": "🔥",
+    "description": "Mencatat aktivitas 7 hari berturut-turut."
+  },
+  "penakluk_tantangan": {
+    "name": "Penakluk Tantangan",
+    "criteria": "challenge_1",
+    "icon": "🏆",
+    "description": "Menyelesaikan satu tantangan."
+  },
+  "kolektor_poin": {
+    "name": "Kolektor Poin",
+    "criteria": "points_300",
+    "icon": "⭐",
+    "description": "Mengumpulkan 300 poin."
+  }
+}
